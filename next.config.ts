@@ -7,6 +7,20 @@ const nextConfig: NextConfig = {
   },
   cacheComponents: true,
   partialPrefetching: true,
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "fakestoreapi.com",
+        pathname: "/img/**",
+      },
+      {
+        protocol: "https",
+        hostname: "fakestoreapi.in",
+        pathname: "/images/**",
+      },
+    ],
+  },
   turbopack: {
     rules: {
       "*.css": {
